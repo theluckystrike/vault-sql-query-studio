@@ -1,0 +1,84 @@
+.vsq-root {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.vsq-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 8px;
+}
+
+.vsq-title {
+	margin: 0;
+}
+
+.vsq-subtitle {
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}
+
+.vsq-editor {
+	margin-bottom: 8px;
+}
+
+.vsq-textarea {
+	width: 100%;
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-small);
+}
+
+.vsq-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.vsq-banner {
+	padding: 8px 12px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+
+.vsq-error {
+	padding: 10px 12px;
+	border-radius: var(--radius-s);
+	background: var(--color-red);
+	color: var(--text-on-accent);
+	font-size: var(--font-ui-small);
+}
+
+.vsq-table-wrap {
+	overflow-x: auto;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+}
+
+.vsq-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: var(--font-ui-small);
+}
+
+.vsq-table th,
+.vsq-table td {
+	padding: 6px 10px;
+	text-align: left;
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.vsq-table th {
+	background: var(--background-secondary);
+	font-weight: 600;
+}
+
+.vsq-empty {
+	padding: 16px;
+	color: var(--text-muted);
+	text-align: center;
+}

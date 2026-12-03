@@ -1,0 +1,11 @@
+{
+	"id": "vault-sql-query-studio",
+	"name": "Vault SQL Query Studio",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Local SQL-like SELECT, WHERE, GROUP BY, and ORDER BY query runner over YAML frontmatter and Bases properties with preview tables and Pro CSV and JSON export.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+	"isDesktopOnly": false
+}
